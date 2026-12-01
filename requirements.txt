@@ -1,0 +1,18 @@
+# Core data science
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Data visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
+ipykernel
+
+# Kaggle data access
+kagglehub
