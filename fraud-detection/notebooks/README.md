@@ -1,0 +1,1 @@
+Keep notebooks for exploratory analysis and visual communication only. Reusable transformations, training, evaluation and inference belong in `src/fraud_detection/`. Do not fit preprocessing on the complete dataset before splitting.
